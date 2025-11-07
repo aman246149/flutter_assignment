@@ -1,10 +1,7 @@
-# Flutter Internship Assignment - Hotspot Host Onboarding
+# Flutter Internship Assignment 
 
-A Flutter application for onboarding potential Hotspot hosts through an interactive questionnaire experience.
+https://github.com/user-attachments/assets/987ab502-c7bc-4478-9a5b-addf70f39e90
 
-## 🎯 Project Overview
-
-This application is designed for individuals applying to become Hotspot hosts on the 8club platform. Hotspot hosts facilitate and manage events at designated locations, fostering community interactions and social engagements. The onboarding questionnaire assesses their suitability and readiness for the role.
 
 ## ✨ Features Implemented
 
@@ -166,4 +163,6 @@ All core requirements have been successfully implemented:
 - ✅ State logging on navigation
 - ✅ API integration for experience data
 
-The application demonstrates professional Flutter development practices and delivers a polished, user-friendly onboarding experience for Hotspot hosts.
+
+Things I can Do to make app better
+I was working on waveform and audio recorder but there was not any good plugin so i did some juggad  on that to get some points.
